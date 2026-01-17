@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- TextView pour afficher l’état du cycle de vie -->
+    <TextView
+        android:id="@+id/tvState"
+        android:text="État actuel : "
+        android:textSize="18sp"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Bouton pour mettre l’application en arrière-plan -->
+    <Button
+        android:id="@+id/btnBackground"
+        android:text="Mettre en arrière-plan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Bouton pour fermer l’application -->
+    <Button
+        android:id="@+id/btnClose"
+        android:text="Fermer l’application"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>
